@@ -1,27 +1,31 @@
->**Note**: Please **fork** this Udacity repository so you have a **remote** repository in **your** GitHub account. Then you can clone the remote repository to your local machine. Later, as a part of the project, you will push your changes to the remote repository in your GitHub account.
+# Bikeshare Data Exploration
 
+### Date created
+26 August 2026
 
-# Project Title
+### Description
+An interactive Python script that explores bikeshare data from three
+major US cities: **Chicago**, **New York City**, and **Washington**.
 
-Describe what your project is about and what it does
+The user is prompted to filter the data by city, month, and day of
+the week. The script then calculates and displays statistics on:
 
-## Information about how to use your project
+- Popular times of travel (most common month, day, and hour)
+- Popular stations and trip routes
+- Trip duration (total and average travel time)
+- User information (user types, gender, and birth year)
 
-This could include:
+The user can also choose to view the raw data five rows at a time.
 
-- Step-by-step instructions for installing or setting up your project.
-- Any software dependencies that need to be installed.
-- Instructions and examples for how to use your project, including any helpful code snippets.
-- Common issues and troubleshooting tips
+### How to use
+1. Make sure the data files are in the same folder as the script.
+2. Run `python bikeshare.py` in your terminal.
+3. Answer the prompts to filter the data.
 
-## Contribution guidelines
+### Files used
+- `bikeshare.py` — the main script
+- `new_york_city.csv` — data file (excluded from version control via `.gitignore`)
 
-If you welcome contributions, provide guidelines on how others can contribute to your project.
-
-## Credits
-
-It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
-
-## Date created
-
-Include the date you created this project and README file.
+### Credits
+This project was completed as part of the Udacity *Programming for
+Data Science with Python* Nanodegree.
