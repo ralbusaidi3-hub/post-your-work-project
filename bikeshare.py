@@ -123,10 +123,12 @@ def main():
         city, month, day = get_filters()
         city_df = load_data(city, month, day)
 
-        time_stats(city_df)
-        station_stats(city_df)
-        trip_duration_stats(city_df)
-        user_stats(city_df)
+        for show_stats in [time_stats, station_stats, trip_duration_stats, user_stats]:
+            show_stats(city_df)
+
+        restart = input('\nWould you like to restart? Enter yes or no.\n')
+        if restart.lower() != 'yes':
+            break
 
 
 if __name__ == "__main__":
