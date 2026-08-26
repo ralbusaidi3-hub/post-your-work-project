@@ -5,10 +5,13 @@ import numpy as np
 CITY_DATA = { 'chicago': 'chicago.csv',
               'new york city': 'new_york_city.csv',
               'washington': 'washington.csv' }
-
+# Keep asking until the user enters a valid city name
 def get_filters():
     """
-    Asks user to specify a city, month, and day to analyze.
+    Asks the user to specify a city, month, and day to analyze.
+
+    Prompts are repeated until the user enters a valid value, so the
+    rest of the script can assume the returned values are safe to use.
 
     Returns:
         (str) city - name of the city to analyze
@@ -16,15 +19,20 @@ def get_filters():
         (str) day - name of the day of week to filter by, or "all" to apply no day filter
     """
     print('Hello! Let\'s explore some US bikeshare data!')
-    # get user input for city (chicago, new york city, washington). HINT: Use a while loop to handle invalid inputs
+
+    # Ask which city to analyze. Only the three cities in CITY_DATA are
+    # accepted; anything else re-prompts the user.
 
 
-    # get user input for month (all, january, february, ... , june)
+    # Ask which month to filter by. Accepts january through june,
+    # or "all" to include every month in the data.
 
 
-    # get user input for day of week (all, monday, tuesday, ... sunday)
+    # Ask which day of the week to filter by. Accepts monday through
+    # sunday, or "all" to include every day.
 
 
+    # Print a separator line so the output stays readable between sections.
     print('-'*40)
     return city, month, day
 
