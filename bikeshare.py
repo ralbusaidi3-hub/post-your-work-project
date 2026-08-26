@@ -129,15 +129,13 @@ def user_stats(df):
 def main():
     while True:
         city, month, day = get_filters()
-        df = load_data(city, month, day)
+        city_df = load_data(city, month, day)
 
-        time_stats(df)
-        station_stats(df)
-        trip_duration_stats(df)
-        user_stats(df)
+        for show_stats in [time_stats, station_stats, trip_duration_stats, user_stats]:
+            show_stats(city_df)
 
-        restart = input('\nWould you like to restart? Enter yes or no.\n')
-        if restart.lower() != 'yes':
+         restart = input('\nWould you like to restart? Enter yes or no.\n')
+        if restart.strip().lower() not in ('yes', 'y'):
             break
 
 
