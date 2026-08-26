@@ -29,3 +29,12 @@ The user can also choose to view the raw data five rows at a time.
 ### Credits
 This project was completed as part of the Udacity *Programming for
 Data Science with Python* Nanodegree.
+
+### Requirements
+- Python 3.x
+- pandas
+- numpy
+
+### Software used
+- Visual Studio Code
+- Git and GitHub for version control
