@@ -126,8 +126,8 @@ def main():
         for show_stats in [time_stats, station_stats, trip_duration_stats, user_stats]:
             show_stats(city_df)
 
-        restart = input('\nWould you like to restart? Enter yes or no.\n')
-        if restart.lower() != 'yes':
+         restart = input('\nWould you like to restart? Enter yes or no.\n')
+        if restart.strip().lower() not in ('yes', 'y'):
             break
 
 
